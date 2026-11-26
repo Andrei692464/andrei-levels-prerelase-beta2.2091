@@ -19,6 +19,7 @@ jobs:
         with:
           combine: true
           target: ${{ matrix.config.target }}
+          path: andrei-levels
   package:
     name: Package
     needs: build
