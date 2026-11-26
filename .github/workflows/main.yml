@@ -19,7 +19,7 @@ jobs:
         with:
           combine: true
           target: ${{ matrix.config.target }}
-          path: andrei-levels
+          path: flat-mod
   package:
     name: Package
     needs: build
